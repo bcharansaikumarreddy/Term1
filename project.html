@@ -1,0 +1,549 @@
+<!doctype html>
+<html>
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+      integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="project.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div id="home">
+      <nav class="navbar navbar-expand-lg navbar-light bg-dark fixed-top">
+        <div class="container">
+          <div class="d-flex flex-row" href="#">
+            <i class="fa-solid fa-microchip" style="color: white"></i>
+            <h1 class="main-heading">QUANTUM TECH</h1>
+          </div>
+          <button
+            class="navbar-toggler bg-light"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ml-auto">
+              <a
+                class="nav-link active text-light"
+                id="navItem1"
+                href="#Learn more"
+              >
+                Learn more
+                <span class="sr-only">(current)</span>
+              </a>
+              <a class="nav-link text-light" href="#quantumchip" id="navItem2"
+                >QUANTUM Chips</a
+              >
+              <a class="nav-link text-light" href="#future" id="navItem3"
+                >Future</a
+              >
+              <a class="nav-link text-light" href="#Follow" id="navItem4"
+                >Follow Us</a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div
+        class="banner-section-bg-container d-flex justify-content-center flex-column"
+      >
+        <div class="text-center">
+          <h1 class="text-light banner-heading">
+            INTRODUCTION TO QUANTUM COMPUTING
+          </h1>
+        </div>
+      </div>
+      <div class="wcu-section pt-5 pb-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h1
+                class="wcu-section-heading"
+                style="text-align: center; color: white"
+              >
+                properties
+              </h1>
+              <p class="wcu-section-description"></p>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="wcu-card p-3 mb-3">
+                <h1 class="card-title mt-3">⚛ Superposition</h1>
+                <p class="card-description">
+                  Qubits can hold multiple states simultaneously, enabling
+                  parallel computation.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="wcu-card p-3 mb-3">
+                <h1 class="card-title mt-3">🔗 Entanglement</h1>
+                <p class="card-description">
+                  Qubits become linked and can share information instantly
+                  across distances.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="wcu-card p-3 mb-3">
+                <h1 class="card-title mt-3">Interference</h1>
+                <p class="card-description">
+                  quantum states combine to amplify correct outcomes and cancel
+                  wrong ones,improving computational accuracy and speed.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="Learn more">
+        <div class="container p-3">
+          <h3>How Does Quantum Computing Works?</h3>
+
+          <div class="container1 shadow rounded">
+            <h3 style="text-align: center">Quantum Bits</h3>
+            <ul class="list1">
+              <li>Can be only 0 or 1</li>
+              <li>Works like a switch (ON/OFF)</li>
+              <li>Used in normal computers, mobiles, laptops</li>
+              <li>
+                Can be 0, 1, or 0 and 1 at the same time → this is called
+                superposition
+              </li>
+              <li>
+                Qubits can also be entangled, meaning the state of one qubit
+                affects another instantly
+              </li>
+              <li>
+                Because of these properties, qubits can store and process much
+                more information than classical bits
+              </li>
+            </ul>
+          </div>
+          <div class="container1 shadow rounded">
+            <h3 style="text-align: center">
+              Applications of Quantum Computing
+            </h3>
+            <ul class="list1">
+              <li>
+                Quantum computers can factor large numbers very fast using
+                algorithms like Shor’s algorithm, which can break current
+                encryption systems.
+              </li>
+              <li>
+                Error correction is difficult and requires many additional
+                qubits.
+              </li>
+              <li>Cryptography and cybersecurity</li>
+              <li>Artificial Intelligence and machine learning</li>
+            </ul>
+          </div>
+          <div class="container1 shadow rounded">
+            <h3 style="text-align: center">Limitations</h3>
+            <ul class="list1">
+              <li>
+                Qubits are very sensitive to environment (noise, temperature).
+              </li>
+              <li>Requires extremely low temperatures (near absolute zero).</li>
+              <li>Error correction is difficult and requires many qubits.</li>
+              <li>Technology is still in early stages</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div id="quantumchip">
+        <div>
+          <div
+            id="carouselExampleCaptions"
+            class="carousel slide m-4"
+            data-ride="carousel"
+          >
+            <ol class="carousel-indicators">
+              <li
+                data-target="#carouselExampleCaptions"
+                data-slide-to="0"
+                class="active"
+              ></li>
+              <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+              <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img
+                  src="https://www.popsci.com/wp-content/uploads/2025/02/Majorana1.jpg?quality=85"
+                  class="d-block w-100"
+                />
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Marojana</h5>
+                  <p>This chip is mor accuracys in quantum computers</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://image.mux.com/61K02ZyqVpl02bl83LW6tAUg6Lm7HGDrVHBq2SN5iDgZE/thumbnail.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Eagle</h5>
+                  <p>This chip is mor accuracys in quantum computers</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://assets.aboutamazon.com/92/90/5095d5244f36950810c6dba0ef3a/1920x1080-ocelot-1.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Ocelot</h5>
+                  <p>This chip is mor accuracys in quantum computers</p>
+                </div>
+              </div>
+            </div>
+            <a
+              class="carousel-control-prev"
+              href="#carouselExampleCaptions"
+              role="button"
+              data-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Previous</span>
+            </a>
+            <a
+              class="carousel-control-next"
+              href="#carouselExampleCaptions"
+              role="button"
+              data-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Next</span>
+            </a>
+          </div>
+        </div>
+
+        <section class="container py-5" style="color: black">
+          <h2 class="text-center mb-4">Overview</h2>
+          <p class="text-center">
+            Now that we understand how quantum computers work and the role of
+            qubits, let us explore three major quantum chips powering modern
+            quantum innovation — Marojana-1, IBM Quantum Chip, and Amazon
+            Quantum Chip.
+          </p>
+        </section>
+
+        <div class="container pb-5">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="chip-card p-4 shadow rounded">
+                <h4 class="mb-3 text-center">Marojana-1 Quantum Chip</h4>
+                <ul>
+                  <li>Developer: Microsoft</li>
+                  <li>Technology: Topoconductor</li>
+                  <li>Performance: Topological qubits</li>
+                  <li>Main Features: High efficiency, scalable architecture</li>
+                  <li>Applications: Research & quantum experiments</li>
+                  <a
+                    href="https://quantumai.google/quantumcomputer"
+                    target="_blank"
+                    >Learn More</a
+                  >
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="chip-card p-4 shadow rounded">
+                <h4 class="mb-3 text-center">IBM Quantum Chip</h4>
+                <ul>
+                  <li>Developer: IBM</li>
+                  <li>Technology: Superconducting Qubits</li>
+                  <li>Performance: Eagle – 127 qubits / Osprey – 433 qubits</li>
+                  <li>Main Features: High stability & scalability</li>
+                  <li>Applications: Cryptography, AI, simulations</li>
+                  <a
+                    href="https://www.ibm.com/quantum?utm_source=chatgpt.com"
+                    target="_blank"
+                    >Learn More</a
+                  >
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="chip-card p-4 shadow rounded">
+                <h4 class="mb-3 text-center">Amazon Quantum Chip</h4>
+                <ul>
+                  <li>Developer: AWS / Amazon Braket</li>
+                  <li>
+                    Technology: Neutral atoms / Ion-trap / Superconducting
+                  </li>
+                  <li>Performance: Varies by provider</li>
+                  <li>Main Features: Cloud-based quantum computing</li>
+                  <li>Applications: Business computing, quantum ML</li>
+                  <a href="https://aws.amazon.com/braket/" target="_blank"
+                    >Learn More</a
+                  >
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="Future">
+        <div class="container pb-5">
+          <h2 class="text-center mb-4" style="color: black">
+            Future Opportunities
+          </h2>
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="future-card p-4 shadow rounded">
+                <h4 class="mb-3 text-center">Drug Discovery & Healthcare</h4>
+                <p>
+                  Quantum computers may simulate molecules at a very detailed
+                  level. This can help scientists design new medicines faster,
+                  understand diseases better, and create personalized treatments
+                  for patients.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="future-card p-4 shadow rounded">
+                <h4 class="mb-3 text-center">Cybersecurity & Cryptography</h4>
+                <p>
+                  Many of today’s encryption methods could be broken by powerful
+                  quantum computers. At the same time, new quantum-safe and
+                  quantum-based encryption methods will protect sensitive data
+                  and communication.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="future-card p-4 shadow rounded">
+                <h4 class="mb-3 text-center">Optimization & Industry</h4>
+                <p>
+                  Quantum algorithms can help optimize complex systems like
+                  traffic, supply chains, logistics, and energy usage. This can
+                  save time, reduce costs, and make industries more efficient
+                  and sustainable.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="container pb-5">
+          <h2 class="text-center mb-4" style="color: black">
+            Quantum AI and Climate Science
+          </h2>
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+              <div class="p-4 shadow rounded future-card">
+                <h5>Quantum Artificial Intelligence</h5>
+                <p>
+                  Quantum machine learning aims to combine the power of quantum
+                  computing with AI. In the future, this may allow faster
+                  pattern recognition, smarter decision-making systems, and new
+                  types of intelligent applications that we cannot build today.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+              <div class="p-4 shadow rounded future-card">
+                <h5>Climate Modeling & Simulations</h5>
+                <p>
+                  Simulating the Earth’s climate is extremely complex. Quantum
+                  computers may help scientists run more accurate climate
+                  models, predict extreme weather events better, and design
+                  solutions to reduce the impact of climate change.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="container pb-5" id="future" style="color: black">
+          <h2 class="text-center mb-4">Challenges Ahead</h2>
+          <p class="text-center">
+            Even though the future looks exciting, there are still many
+            challenges in quantum computing:
+          </p>
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="p-4 shadow rounded future-card">
+                <h5>Hardware Limitations</h5>
+                <p>
+                  Qubits are very sensitive to noise and temperature. Building
+                  stable and large-scale quantum computers with millions of
+                  qubits is still a big engineering challenge.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="p-4 shadow rounded future-card">
+                <h5>Error Correction</h5>
+                <p>
+                  Quantum systems can easily make errors. Researchers are
+                  developing quantum error correction methods to make
+                  calculations reliable and practical for real-world use.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="p-4 shadow rounded future-card">
+                <h5>Skills & Education</h5>
+                <p>
+                  The world needs more trained people in quantum physics,
+                  computer science, and engineering. Education and collaboration
+                  will play a key role in building the future quantum workforce.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="container pb-5" style="color: black">
+          <h2 class="text-center mb-4">Conclusion</h2>
+          <p class="text-center">
+            Quantum computing is not a replacement for classical computers, but
+            a powerful partner for solving very hard problems. The future with
+            quantum computing will depend on how responsibly we develop the
+            technology, create secure systems, and use it to improve life on
+            Earth. For students and researchers, this is a fantastic time to
+            learn, explore, and contribute to this new era of computing.
+          </p>
+        </section>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 mar">
+            <div class="p-4 bg-light border rounded mt-4 mb-4 mr-3 ml-3">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-envelope-at right"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2zm3.708 6.208L1 11.105V5.383zM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2z"
+                />
+                <path
+                  d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648m-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z"
+                />
+              </svg>
+              <h5>Support Details</h5>
+              <p class="mb-1">Email: bcharansaikumarreddy@gmail.com</p>
+              <p class="mb-1">Phone: +91 78931 22815</p>
+              <p>Working Hours: 9 AM – 4 PM, Mon–Sat</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer p-3" id="Follow">
+        © 2025 Quantum Computing Project | All Rights Reserved
+        <div class="d-flex flex justify-content-center p-4">
+          <div>
+            <ul>
+              <li style="color: #9eff6e">Learn</li>
+              <li>What Is AWS?</li>
+              <li>What Is Cloud Computing?</li>
+              <li>What Is Agentic AI?</li>
+              <li>Cloud Computing Concepts Hub</li>
+              <li>AWS Cloud Security</li>
+            </ul>
+          </div>
+          <div>
+            <ul>
+              <li style="color: #9eff6e">Resources</li>
+              <li>Getting Started</li>
+              <li>Training</li>
+              <li>AWS Trust Center</li>
+              <li>AWS Solutions Library</li>
+              <li>Architecture Center</li>
+            </ul>
+          </div>
+          <div>
+            <ul>
+              <li style="color: #9eff6e">Developers</li>
+              <li>charan</li>
+              <li>Manahor</li>
+              <li>Akshay</li>
+              <li>Ganash</li>
+              <li>Siddhartha</li>
+            </ul>
+          </div>
+        </div>
+        <div class="display">
+          <a
+            href="https://www.instagram.com/ganiii_019?igsh=M2VobmdjOGNtbm02"
+            target="_blank"
+            ><i class="fa-brands fa-instagram" style="color: white"></i
+          ></a>
+          <a href="https://discord.gg/DGq837eA" target="_blank"
+            ><i class="fa-brands fa-discord" style="color: white"></i
+          ></a>
+          <a
+            href="linkedin.com/in/edhara-naga-sai-manohar-8907a5371"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin" style="color: white"></i
+          ></a>
+          <i class="fa-brands fa-snapchat"></i>
+          <a
+            href="https://youtube.com/@bciheasrsayn?si=GfHUXJJZ0BGUChbg "
+            target="_blank"
+            ><i class="fa-brands fa-youtube" style="color: white"></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      type="text/javascript"
+      src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"
+    ></script>
+  </body>
+</html>
